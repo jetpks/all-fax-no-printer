@@ -16,10 +16,10 @@ gem "omniauth"
 gem "omniauth-github"
 
 # Web framework
-gem "hanami", "3.0.2"
+gem "hanami", "3.0.3"
 gem "hanami-db", "3.0.0"
-gem "hanami-action", "3.0.1"
-gem "hanami-router", "3.0.0"
+gem "hanami-action", "3.0.3"
+gem "hanami-router", "3.0.1"
 
 # Async server
 gem "falcon", "0.57.0"
@@ -29,14 +29,14 @@ gem "async-redis", "0.14.0"
 
 # Persistence
 gem "rom", "5.4.3"
-gem "rom-sql", "3.7.0"
+gem "rom-sql", "3.8.0"
 gem "sequel", "5.110.0"
 gem "pg", "1.7.0"
 
 # dry-rb suite
-gem "dry-types", "1.9.1"
+gem "dry-types", "1.9.2"
 gem "dry-validation", "1.11.1"
-gem "dry-monads", "1.11.0"
+gem "dry-monads", "1.11.1"
 gem "dry-operation", ">= 1.0.1"
 
 # CLI + build
